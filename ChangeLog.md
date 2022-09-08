@@ -1,0 +1,4 @@
+- todo: Need to start with simple Python program and explain comments
+- todo: Starting apps - one string, one int variable, string concatenation, input conversion
+- todo: print() is confusing for lot of people with no prior programming knowledge. Need to demystify
+- learning: Teaching with code examples does not work for non CS beginners

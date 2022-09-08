@@ -1,3 +1,2 @@
-# Welcome to the py101 wiki!
-
+- [[ChangeLog]]
 - [[learnpy]]

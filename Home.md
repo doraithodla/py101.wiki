@@ -1,3 +1,4 @@
-- [[Beginner Python Project Ideas]]
+- [[Beginner Python Project Ideas]]'
+- [[Resources]]
 - [[ChangeLog]]
 - [[learnpy]]

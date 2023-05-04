@@ -1,2 +1,3 @@
+- [[Beginner Python Project Ideas]]
 - [[ChangeLog]]
 - [[learnpy]]
